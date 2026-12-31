@@ -83,6 +83,8 @@ Questions or replications welcome. Find me on
 
 ## Update 2026-09-02: a plain supervised model on corrected labels beats the GRPO winner by roughly 30x
 
+> **Correction (30 December 2026):** 383 of these 580 documents were in the training data. On the 197 that were not, this model's retrieval is at chance (1 of 197). The 314x and 273x figures are withdrawn as held-out results. Later tests also put in doubt the reading below that the labels were the binding constraint.
+
 Since the numbers above were written, an audit of the training corpus found that its
 labels were short topic summaries rather than the "what has the model integrated at this
 point" descriptions the labeling instruction asked for. The corpus was relabeled with a
